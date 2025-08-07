@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day 4 - Tailwind CSS: Responsive & Hover</title>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-6 space-y-8">
+
+  <!-- 1. Responsive Background Color -->
+  <div class="bg-red-400 sm:bg-yellow-400 md:bg-green-400 lg:bg-blue-400 text-white p-6 text-center rounded">
+    <h2 class="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold">
+      Responsive Background & Text Size
+    </h2>
+    <p class="mt-2">Resize the screen to see color and text size change</p>
+  </div>
+
+  <!-- 2. Responsive Flexbox Layout -->
+  <div class="flex flex-col md:flex-row gap-4">
+    <div class="flex-1 bg-white p-4 rounded shadow text-center">
+      <p class="text-sm md:text-base">Box 1 (stacked on small, side-by-side on medium+)</p>
+    </div>
+    <div class="flex-1 bg-white p-4 rounded shadow text-center">
+      <p class="text-sm md:text-base">Box 2 (responsive layout using flex)</p>
+    </div>
+  </div>
+
+  <!-- 3. Hover Button with Color & Scale -->
+  <div class="text-center">
+    <button class="bg-purple-500 hover:bg-purple-700 text-white font-semibold py-3 px-6 rounded transition duration-300 transform hover:scale-105">
+      Hover Me
+    </button>
+    <p class="mt-2 text-gray-600">Button changes color & grows slightly on hover</p>
+  </div>
+
+  <!-- 4. Hover Effect on Text -->
+  <div class="text-center">
+    <p class="text-gray-600 hover:text-black text-lg transition duration-300">
+      Hover over this text to change its color
+    </p>
+  </div>
+
+</body>
+</html>
